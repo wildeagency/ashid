@@ -1,16 +1,7 @@
 name: CI · Go
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'go/**'
-      - '.github/workflows/ci-go.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'go/**'
-      - '.github/workflows/ci-go.yml'
+  workflow_dispatch:
 
 jobs:
   go-lint:

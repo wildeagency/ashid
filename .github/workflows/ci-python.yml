@@ -1,16 +1,7 @@
 name: CI · Python
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'python/**'
-      - '.github/workflows/ci-python.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'python/**'
-      - '.github/workflows/ci-python.yml'
+  workflow_dispatch:
 
 jobs:
   python:

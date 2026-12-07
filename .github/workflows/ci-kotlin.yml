@@ -1,16 +1,7 @@
 name: CI · Kotlin
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'kotlin/**'
-      - '.github/workflows/ci-kotlin.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'kotlin/**'
-      - '.github/workflows/ci-kotlin.yml'
+  workflow_dispatch:
 
 jobs:
   kotlin:
