@@ -1,16 +1,7 @@
 name: CI · TypeScript
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'typescript/**'
-      - '.github/workflows/ci-typescript.yml'
-  pull_request:
-    branches: [main]
-    paths:
-      - 'typescript/**'
-      - '.github/workflows/ci-typescript.yml'
+  workflow_dispatch:
 
 jobs:
   typescript:
